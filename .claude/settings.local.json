@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/paperclip/instances/default/projects/b983c24c-b4b1-4653-bca8-5bf29f74892e/orthos-jam-2026/scripts/paperclip-issue-update.sh:*)",
+      "Bash(/paperclip/instances/default/projects/b983c24c-b4b1-4653-bca8-5bf29f74892e/orthos-jam-2026/scripts/paperclip:*)",
+      "Bash(curl:*)",
+      "Bash(env)",
+      "Bash(env:*)"
+    ],
+    "additionalDirectories": [
+      "/paperclip/instances/default/companies/b983c24c-b4b1-4653-bca8-5bf29f74892e",
+      "/paperclip/instances/default/companies/b983c24c-b4b1-4653-bca8-5bf29f74892e/acp-engine/agents/d9bb92d3-cc73-43a2-a3d1-ef8d7b39f730",
+      "/paperclip/instances/default/workspaces/d9bb92d3-cc73-43a2-a3d1-ef8d7b39f730"
+    ],
+    "defaultMode": "default"
+  }
+}
