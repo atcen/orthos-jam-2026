@@ -1,7 +1,7 @@
 config_version=5
 
 [application]
-config/name="Orthos Jam 2026"
+config/name="Lost Property Night Shift"
 run/main_scene="res://scenes/main_menu.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 

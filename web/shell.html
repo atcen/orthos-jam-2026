@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, user-scalable=no">
@@ -10,11 +10,14 @@ canvas{display:block;width:100%;height:100%;outline:none;touch-action:none}
 #status{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:#000}
 #status-notice{display:none}
 progress{width:40%}
+#rot{display:none;position:absolute;top:0;left:0;right:0;padding:6px;text-align:center;background:#e8b04a;color:#1b1620;font-size:14px;z-index:5}
+@media (orientation:portrait) and (max-width:800px){#rot{display:block}}
 </style>
 $GODOT_HEAD_INCLUDE
 </head>
 <body>
-<canvas id="canvas" tabindex="0">HTML5 canvas wird nicht unterstützt.</canvas>
+<canvas id="canvas" tabindex="0">HTML5 canvas is not supported.</canvas>
+<div id="rot">Tip: rotate your phone to landscape for the best view.</div>
 <div id="status"><progress id="status-progress" value="0" max="1"></progress><div id="status-notice"></div></div>
 <script src="$GODOT_URL"></script>
 <script>
@@ -29,8 +32,8 @@ document.addEventListener('pointerdown',function(){document.getElementById('canv
 const GODOT_CONFIG=$GODOT_CONFIG;
 const engine=new Engine(GODOT_CONFIG);
 const bar=document.getElementById('status-progress'),status=document.getElementById('status'),notice=document.getElementById('status-notice');
-if(!Engine.isWebGLAvailable()){status.textContent='WebGL2 wird nicht unterstützt.';}
-else engine.startGame({onProgress:function(c,t){if(t>0){bar.value=c;bar.max=t;}}}).then(function(){status.style.display='none';},function(err){status.textContent='Fehler: '+err;});
+if(!Engine.isWebGLAvailable()){status.textContent='WebGL2 is not supported.';}
+else engine.startGame({onProgress:function(c,t){if(t>0){bar.value=c;bar.max=t;}}}).then(function(){status.style.display='none';},function(err){status.textContent='Error: '+err;});
 </script>
 </body>
 </html>
