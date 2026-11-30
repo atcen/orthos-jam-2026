@@ -2,7 +2,7 @@ class_name Data
 ## Alle Texte und Inhalte. Zeilenpräfix: "@" = Spieler, "*" = Erzählung, sonst Besucher.
 ## Keine Gedankenstriche in Spieltexten.
 
-const TIDEWATCH_URL := "https://orthos.itch.io/tidewatch"
+const TIDEWATCH_URL := "https://jimgarrett.itch.io/tidewatch"
 
 const NIGHTS := {
 	1: {"title": "Night 1: Tuesday", "times": ["23:40", "02:10"], "intro": [
