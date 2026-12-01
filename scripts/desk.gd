@@ -453,12 +453,14 @@ func _visitor_leaves() -> void:
 func _open_shelf() -> void:
 	phase = "shelf"
 	shelf.visible = true
+	hud.visible = false
 	Game.sfx("click")
 	_select("timer" if sel_id == "" else sel_id)
 	(cards[0] as Button).grab_focus()
 
 func _close_shelf() -> void:
 	shelf.visible = false
+	hud.visible = true
 	if phase == "shelf":
 		_show_options()
 
@@ -496,6 +498,7 @@ func _wind() -> void:
 
 func _hand_over() -> void:
 	shelf.visible = false
+	hud.visible = true
 	var res := "wrong"
 	if sel_id == enc["right"]:
 		res = "good"
